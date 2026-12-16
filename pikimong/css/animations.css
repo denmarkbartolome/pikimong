@@ -1,0 +1,15 @@
+.hero-text{animation:rise .8s ease-out both}
+.hero-art img{animation:float 5s ease-in-out infinite;filter:drop-shadow(0 24px 22px #2e215040)}
+.sugar{position:absolute;top:0;width:5px;height:5px;border-radius:50%;background:#fff;opacity:0;pointer-events:none;animation:fall 4s linear infinite}
+.card{transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #2e21501f}
+.card img{transition:transform .4s}
+.card:hover img{transform:rotate(-6deg) scale(1.05)}
+.btn,.add{transition:transform .15s}
+.btn:active,.add:active{transform:scale(.94)}
+.bump{animation:bump .35s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes float{50%{transform:translateY(-14px) rotate(1.5deg)}}
+@keyframes fall{20%{opacity:1}to{opacity:0;transform:translateY(300px)}}
+@keyframes bump{50%{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

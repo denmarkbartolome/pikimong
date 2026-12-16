@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIKIMONG | Homemade Polvoron</title>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">PIKIMONG</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav class="links">
+      <a href="#flavors">Flavors</a>
+      <a href="#about">About</a>
+      <a href="#order">Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Soft, milky polvoron that melts in one bite</h1>
+        <p>Pressed by hand in small batches, for merienda, pasalubong and gifts.</p>
+        <a href="#flavors" class="btn">Choose your flavor</a>
+      </div>
+      <div class="hero-art">
+        <img src="images/classic.webp" alt="PIKIMONG classic polvoron">
+      </div>
+    </section>
+
+    <section id="flavors">
+      <h2>Flavors</h2>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About PIKIMONG</h2>
+      <p>We make polvoron the familiar way: toasted flour, milk, sugar and butter, mixed well and molded one piece at a time.</p>
+    </section>
+
+    <section id="order" class="order">
+      <h2>Your order</h2>
+      <ul id="cart"></ul>
+      <p id="total" aria-live="polite"></p>
+      <button class="btn" id="copy">Copy order</button>
+      <p id="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> PIKIMONG</footer>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
